@@ -1,10 +1,13 @@
-### possible Libraries to use
+## possible Libraries to use
 
 - Librosa - Audio and music signal processing Python Library: https://librosa.org/doc/latest/index.html 
 - OpenSMILE - Open-source Speech and Music Interpretation by Large-space Extraction - https://pypi.org/project/opensmile/ 
 - Maya Python - https://help.autodesk.com/cloudhelp/2026/CHS/MAYA-API-REF/py_ref/ 
+__Documentation is needed on what libraries are used so if running on a local system then one short script can be ran to install/verify installs for easy transistions between systems__
 
-### Preprocessing 
+## Preprocessing 
+____
+*download_data.py* Located in src/ should not be touched. It downloads the dataset and unzips the files and puts them into data/data_raw/ it's imported in the SERENA.ipynb file and is ran from there. 
 - need to decide what techniques to be used
     - Classic ML for a quick baseline 
     - Spectograms + CNN

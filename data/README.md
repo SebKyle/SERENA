@@ -1,6 +1,6 @@
 ### Data set information: 
 
-__Data set can be found at: https://zenodo.org/records/1188976?preview_file=undefined . The dataset used is located in the Audio_Speech_Actors_01-24.zip file. The file can be downloaded and extracted and then all files located inside of the folder can be moved to ../data/data_raw. There are 64 WAV files in each actor folder giving a total dataset of 1,440 .wav files. The data raw file structure after downloading the data should look like the tree listed below__
+__Data set can be found at: https://zenodo.org/records/1188976?preview_file=undefined . The dataset used is located in the Audio_Speech_Actors_01-24.zip file. The file can be downloaded and extracted and then all files located inside of the folder can be moved to ../data/data_raw. There are 60 .wav files in each actor folder and 24 actors giving a total dataset of 1,440 .wav files. The data raw file structure after downloading the data should look like the tree listed below__
 
 data_raw/
 ├─ Actor_01/
