@@ -6,4 +6,4 @@ __Each of the 7356 RAVDESS files has a unique filename. The filename consists of
 - Emotional intensity (01 = normal, 02 = strong). NOTE: There is no strong intensity for the 'neutral' emotion.
 - Statement (01 = "Kids are talking by the door", 02 = "Dogs are sitting by the door").
 - Repetition (01 = 1st repetition, 02 = 2nd repetition).
-- Actor (01 to 24. Odd numbered actors are male, even numbered actors are female).
+- Actor (01 to 24. Odd numbered actors are male, even numbered actors are female).  `1  

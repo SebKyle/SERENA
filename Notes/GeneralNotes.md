@@ -13,3 +13,6 @@ ____
     - Spectograms + CNN
     - Sequence Models (CRNN /LSTM/ Transformer)
     - Multimodal fusion? 
+
+
+- Need to filter training set and testing set for CNN. Plan is to filter out 2 female and 2 male actors for testing. 
