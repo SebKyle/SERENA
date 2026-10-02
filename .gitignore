@@ -1,2 +1,5 @@
 /data/data_raw/*
 /data/data_clean/*
+/results/serena_cnn_ResNet18.pt
+/results/serena_cnn_ResNet50.pt
+/results/serena_cnn_VGG16.pt
