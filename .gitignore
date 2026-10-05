@@ -10,6 +10,9 @@
 *.ckpt
 *.safetensors
 *.onnx
+/results/*
+!/results/CNN_Training_Results.csv
+
 
 # Experiment logs
 runs/
