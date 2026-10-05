@@ -4,15 +4,15 @@
 *.zip
 
 # Training outputs / model weights
-/results/
+# Ignore everything inside results/ except the results log. This must be /results/* (the contents),
+# not /results/ (the folder): git never looks inside an ignored folder, so the ! exception would never apply.
+/results/*
+!/results/CNN_Training_Results.csv
 *.pt
 *.pth
 *.ckpt
 *.safetensors
 *.onnx
-/results/*
-!/results/CNN_Training_Results.csv
-
 
 # Experiment logs
 runs/
