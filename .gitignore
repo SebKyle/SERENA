@@ -1,5 +1,37 @@
-/data/data_raw/*
-/data/data_clean/*
-/results/serena_cnn_ResNet18.pt
-/results/serena_cnn_ResNet50.pt
-/results/serena_cnn_VGG16.pt
+# Dataset (downloaded zip, raw audio, generated spectrograms/metadata)
+/data/data_raw/
+/data/data_clean/
+*.zip
+
+# Training outputs / model weights
+/results/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Experiment logs
+runs/
+lightning_logs/
+wandb/
+mlruns/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
