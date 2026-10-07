@@ -1,5 +1,10 @@
-Model_Name,Loss,Accuracy,TimeStamp
-ResNet18,8.3347,0.55,2026-10-05 18:31:36
-ResNet50,9.3855,0.5917,2026-10-05 18:38:23
-VGG16,8.2516,0.4917,2026-10-05 18:44:58
-ConvNeXtV2-tiny,10.0797,0.5083,2026-10-05 19:11:30
+Model_Name,Loss,Accuracy,TimeStamp,ImageSize,Comment
+ResNet18,8.3347,0.55,2026-10-05 18:31:36, 224x224,"Compiled, Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ResNet50,9.3855,0.5917,2026-10-05 18:38:23, 224x224,"Compiled, Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+VGG16,8.2516,0.4917,2026-10-05 18:44:58, 224x224,"Compiled, Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ConvNeXtV2-tiny,10.0797,0.5083,2026-10-05 19:11:30, 224x224,"Compiled, Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ConvNeXtV2-tiny,10.0712,0.575,2026-10-06 20:20:21,224x224,"Compiled, Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ConvNeXtV2-tiny,8.8324,0.5792,2026-10-06 20:31:15,224x224,"Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ResNet18,6.4327,0.575,2026-10-06 20:33:32,224x224,"Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+ResNet50,13.9925,0.5042,2026-10-06 20:37:26,224x224,"Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
+VGG16,7.3772,0.5917,2026-10-06 20:44:32,224x224,"Frozen backbone, head only: 10 epochs, Adam lr 1e-3. Then unfroze stages 2-3 + final layernorm: 15 epochs, AdamW lr 1e-4 wd 1e-2"
