@@ -1,0 +1,17 @@
+evaluation,emotion,precision,recall,f1-score,support
+holdout_21-24,angry,0.5814,0.7812,0.6667,32.0
+holdout_21-24,calm,0.5714,0.625,0.597,32.0
+holdout_21-24,disgust,0.5652,0.8125,0.6667,32.0
+holdout_21-24,fearful,0.5909,0.4062,0.4815,32.0
+holdout_21-24,happy,0.5161,0.5,0.5079,32.0
+holdout_21-24,neutral,0.2727,0.1875,0.2222,16.0
+holdout_21-24,sad,0.5,0.375,0.4286,32.0
+holdout_21-24,surprised,0.7143,0.625,0.6667,32.0
+cv_all_24_actors,angry,0.6935,0.7188,0.7059,192.0
+cv_all_24_actors,calm,0.658,0.6615,0.6597,192.0
+cv_all_24_actors,disgust,0.6582,0.6719,0.6649,192.0
+cv_all_24_actors,fearful,0.558,0.526,0.5416,192.0
+cv_all_24_actors,happy,0.5533,0.5677,0.5604,192.0
+cv_all_24_actors,neutral,0.4881,0.4271,0.4556,96.0
+cv_all_24_actors,sad,0.4372,0.4531,0.445,192.0
+cv_all_24_actors,surprised,0.5654,0.5625,0.564,192.0
